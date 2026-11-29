@@ -78,6 +78,8 @@ def main():
     ap.add_argument("--reopen-regex", default="reopen")
     ap.add_argument("--start", choices=["identified", "created"], default="identified",
                     help="start of the end-to-end duration in K3/K4 (default: DateIdentified)")
+    ap.add_argument("--min-identified", default="2023-01-01",
+                    help="identification dates before this are treated as invalid (default 2023-01-01)")
     a = ap.parse_args()
     d = Path(a.dir).expanduser()
     m = d / "model"
@@ -98,6 +100,12 @@ def main():
                  if a.start == "identified" and "DAYS_IDENTIFIED_TO_RESOLVED" in cases else "DAYS_CREATED_TO_RESOLVED")
     cases["DAYS_E2E"] = cases[start_col].where(cases[start_col] >= 0)
     print(f"End-to-end duration for K3/K4 = {start_col}; negative values dropped: {(cases[start_col] < 0).sum():,}")
+    # implausible identification dates (placeholders such as 1900-01-01, entries years before the system
+    # went live) would create cases lasting decades; drop their duration
+    if start_col == "DAYS_IDENTIFIED_TO_RESOLVED" and "DateIdentified" in cases:
+        bad = cases["DateIdentified"] < pd.Timestamp(a.min_identified)
+        print(f"DateIdentified before {a.min_identified}: {int(bad.sum()):,} cases -> duration dropped")
+        cases.loc[bad, ["DAYS_E2E", "DAYS_IDENTIFIED_TO_RESOLVED"]] = np.nan
     ev = pd.read_csv(m / "events.csv", low_memory=False)
     ev["TIMESTAMP"] = pd.to_datetime(ev["TIMESTAMP"], format="mixed", errors="coerce")
     tasks = pd.read_csv(m / "tasks.csv", low_memory=False)
