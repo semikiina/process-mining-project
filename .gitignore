@@ -3,6 +3,8 @@ kpi/
 model/
 data/
 rq5/
+drivers/
+process_models/
 
 # Python
 __pycache__/
