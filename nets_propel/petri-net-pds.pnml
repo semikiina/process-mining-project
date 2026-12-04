@@ -1,0 +1,1061 @@
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+    <net id="net1" type="http://www.pnml.org/version-2009/grammar/ptnet">
+        <page id="page1">
+            <place id="p0">
+                <name>
+                    <text>p0</text>
+                </name>
+                <initialMarking>
+                    <text>1</text>
+                </initialMarking>
+            </place>
+            <place id="p1">
+                <name>
+                    <text>p1</text>
+                </name>
+            </place>
+            <place id="p2">
+                <name>
+                    <text>p2</text>
+                </name>
+            </place>
+            <place id="p3">
+                <name>
+                    <text>p3</text>
+                </name>
+            </place>
+            <place id="p4">
+                <name>
+                    <text>p4</text>
+                </name>
+            </place>
+            <place id="p5">
+                <name>
+                    <text>p5</text>
+                </name>
+            </place>
+            <place id="p6">
+                <name>
+                    <text>p6</text>
+                </name>
+            </place>
+            <place id="p7">
+                <name>
+                    <text>p7</text>
+                </name>
+            </place>
+            <place id="p8">
+                <name>
+                    <text>p8</text>
+                </name>
+            </place>
+            <place id="p9">
+                <name>
+                    <text>p9</text>
+                </name>
+            </place>
+            <place id="p10">
+                <name>
+                    <text>p10</text>
+                </name>
+            </place>
+            <place id="p11">
+                <name>
+                    <text>p11</text>
+                </name>
+            </place>
+            <place id="p12">
+                <name>
+                    <text>p12</text>
+                </name>
+            </place>
+            <place id="p13">
+                <name>
+                    <text>p13</text>
+                </name>
+            </place>
+            <place id="p14">
+                <name>
+                    <text>p14</text>
+                </name>
+            </place>
+            <place id="p15">
+                <name>
+                    <text>p15</text>
+                </name>
+            </place>
+            <place id="p16">
+                <name>
+                    <text>p16</text>
+                </name>
+            </place>
+            <place id="p17">
+                <name>
+                    <text>p17</text>
+                </name>
+            </place>
+            <place id="p18">
+                <name>
+                    <text>p18</text>
+                </name>
+            </place>
+            <place id="p19">
+                <name>
+                    <text>p19</text>
+                </name>
+            </place>
+            <place id="p20">
+                <name>
+                    <text>p20</text>
+                </name>
+            </place>
+            <place id="p21">
+                <name>
+                    <text>p21</text>
+                </name>
+            </place>
+            <place id="p22">
+                <name>
+                    <text>p22</text>
+                </name>
+            </place>
+            <place id="p23">
+                <name>
+                    <text>p23</text>
+                </name>
+            </place>
+            <place id="p24">
+                <name>
+                    <text>p24</text>
+                </name>
+            </place>
+            <transition id="t0">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000000"/>
+            </transition>
+            <transition id="t1">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000001"/>
+            </transition>
+            <transition id="t2">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000002"/>
+            </transition>
+            <transition id="t3">
+                <name>
+                    <text>Copy Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t4">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000004"/>
+            </transition>
+            <transition id="t5">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000005"/>
+            </transition>
+            <transition id="t6">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000006"/>
+            </transition>
+            <transition id="t7">
+                <name>
+                    <text>Create Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t8">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000008"/>
+            </transition>
+            <transition id="t9">
+                <name>
+                    <text>Review Completed</text>
+                </name>
+            </transition>
+            <transition id="t10">
+                <name>
+                    <text>Issue To Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t11">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000000b"/>
+            </transition>
+            <transition id="t12">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000000c"/>
+            </transition>
+            <transition id="t13">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000000d"/>
+            </transition>
+            <transition id="t14">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000000e"/>
+            </transition>
+            <transition id="t15">
+                <name>
+                    <text>Task Change Completion Date</text>
+                </name>
+            </transition>
+            <transition id="t16">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000010"/>
+            </transition>
+            <transition id="t17">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000011"/>
+            </transition>
+            <transition id="t18">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000012"/>
+            </transition>
+            <transition id="t19">
+                <name>
+                    <text>Task Created</text>
+                </name>
+            </transition>
+            <transition id="t20">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000014"/>
+            </transition>
+            <transition id="t21">
+                <name>
+                    <text>Assign Task</text>
+                </name>
+            </transition>
+            <transition id="t22">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000016"/>
+            </transition>
+            <transition id="t23">
+                <name>
+                    <text>Task Change Study Site</text>
+                </name>
+            </transition>
+            <transition id="t24">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000018"/>
+            </transition>
+            <transition id="t25">
+                <name>
+                    <text>Task Closed</text>
+                </name>
+            </transition>
+            <transition id="t26">
+                <name>
+                    <text>Task Change Days Open</text>
+                </name>
+            </transition>
+            <transition id="t27">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000001b"/>
+            </transition>
+            <transition id="t28">
+                <name>
+                    <text>Task Change Category</text>
+                </name>
+            </transition>
+            <transition id="t29">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000001d"/>
+            </transition>
+            <transition id="t30">
+                <name>
+                    <text>Task Change Study Country</text>
+                </name>
+            </transition>
+            <transition id="t31">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000001f"/>
+            </transition>
+            <transition id="t32">
+                <name>
+                    <text>Task Change Clinical User Type</text>
+                </name>
+            </transition>
+            <transition id="t33">
+                <name>
+                    <text>Change In Corrective Action</text>
+                </name>
+            </transition>
+            <transition id="t34">
+                <name>
+                    <text>Change Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t35">
+                <name>
+                    <text>Update Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t36">
+                <name>
+                    <text>Change in Correction Date</text>
+                </name>
+            </transition>
+            <transition id="t37">
+                <name>
+                    <text>Escalate To CDD Team</text>
+                </name>
+            </transition>
+            <transition id="t38">
+                <name>
+                    <text>Escalate To Trial Squad</text>
+                </name>
+            </transition>
+            <transition id="t39">
+                <name>
+                    <text>Review Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t40">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000028"/>
+            </transition>
+            <transition id="t41">
+                <name>
+                    <text>Close Task Monitoring Item</text>
+                </name>
+            </transition>
+            <transition id="t42">
+                <name>
+                    <text>Create Task Monitoring Item</text>
+                </name>
+            </transition>
+            <transition id="t43">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-00000000002b"/>
+            </transition>
+            <transition id="t44">
+                <name>
+                    <text>Change Correction Not Possible</text>
+                </name>
+            </transition>
+            <transition id="t45">
+                <name>
+                    <text>Downgrade Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t46">
+                <name>
+                    <text>Implement Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t47">
+                <name>
+                    <text>Reopen Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t48">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000030"/>
+            </transition>
+            <transition id="t49">
+                <name>
+                    <text>Assign Task Monitoring Item</text>
+                </name>
+            </transition>
+            <transition id="t50">
+                <name>
+                    <text>Change in Category</text>
+                </name>
+            </transition>
+            <transition id="t51">
+                <name>
+                    <text>Change in Correction</text>
+                </name>
+            </transition>
+            <transition id="t52">
+                <name>
+                    <text>Protocol Deviation To Issue</text>
+                </name>
+            </transition>
+            <transition id="t53">
+                <name>
+                    <text>Change in Sub Category</text>
+                </name>
+            </transition>
+            <transition id="t54">
+                <name>
+                    <text>Upgrade Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t55">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000037"/>
+            </transition>
+            <transition id="t56">
+                <name>
+                    <text>Identify Protocol Deviation</text>
+                </name>
+            </transition>
+            <transition id="t57">
+                <name>
+                    <text>tau</text>
+                </name>
+                <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="00000000-0000-0000-0000-000000000039"/>
+            </transition>
+            <transition id="t58">
+                <name>
+                    <text>Finalise Protocol Deviation</text>
+                </name>
+            </transition>
+            <arc id="a0" source="p0" target="t0">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a1" source="t0" target="p3">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a2" source="p4" target="t1">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a3" source="t1" target="p2">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a4" source="p3" target="t2">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a5" source="t2" target="p5">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a6" source="p3" target="t3">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a7" source="t3" target="p5">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a8" source="p5" target="t4">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a9" source="t4" target="p6">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a10" source="p7" target="t5">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a11" source="t5" target="p4">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a12" source="p6" target="t6">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a13" source="t6" target="p8">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a14" source="p6" target="t7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a15" source="t7" target="p8">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a16" source="p6" target="t8">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a17" source="t8" target="p9">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a18" source="p6" target="t9">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a19" source="t9" target="p9">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a20" source="p9" target="t10">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a21" source="t10" target="p8">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a22" source="p8" target="t11">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a23" source="t11" target="p10">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a24" source="p8" target="t12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a25" source="t12" target="p11">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a26" source="p12" target="t13">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a27" source="t13" target="p10">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a28" source="p11" target="t14">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a29" source="t14" target="p13">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a30" source="p11" target="t15">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a31" source="t15" target="p13">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a32" source="p13" target="t16">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a33" source="t16" target="p15">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a34" source="p13" target="t17">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a35" source="t17" target="p16">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a36" source="t17" target="p19">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a37" source="p17" target="t18">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a38" source="p20" target="t18">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a39" source="t18" target="p15">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a40" source="p16" target="t19">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a41" source="t19" target="p18">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a42" source="p18" target="t20">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a43" source="t20" target="p17">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a44" source="p18" target="t21">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a45" source="t21" target="p17">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a46" source="p19" target="t22">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a47" source="t22" target="p20">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a48" source="p19" target="t23">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a49" source="t23" target="p20">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a50" source="p15" target="t24">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a51" source="t24" target="p14">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a52" source="p15" target="t25">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a53" source="t25" target="p14">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a54" source="p13" target="t26">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a55" source="t26" target="p14">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a56" source="p14" target="t27">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a57" source="t27" target="p21">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a58" source="p14" target="t28">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a59" source="t28" target="p21">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a60" source="p21" target="t29">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a61" source="t29" target="p22">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a62" source="p21" target="t30">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a63" source="t30" target="p22">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a64" source="p22" target="t31">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a65" source="t31" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a66" source="p22" target="t32">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a67" source="t32" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a68" source="p11" target="t33">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a69" source="t33" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a70" source="p11" target="t34">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a71" source="t34" target="p23">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a72" source="p23" target="t35">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a73" source="t35" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a74" source="p11" target="t36">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a75" source="t36" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a76" source="p11" target="t37">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a77" source="t37" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a78" source="p11" target="t38">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a79" source="t38" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a80" source="p11" target="t39">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a81" source="t39" target="p12">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a82" source="p12" target="t40">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a83" source="t40" target="p11">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a84" source="p8" target="t41">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a85" source="t41" target="p10">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a86" source="p8" target="t42">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a87" source="t42" target="p10">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a88" source="p10" target="t43">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a89" source="t43" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a90" source="p10" target="t44">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a91" source="t44" target="p24">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a92" source="p10" target="t45">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a93" source="t45" target="p24">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a94" source="p10" target="t46">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a95" source="t46" target="p24">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a96" source="p10" target="t47">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a97" source="t47" target="p24">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a98" source="p24" target="t48">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a99" source="t48" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a100" source="p24" target="t49">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a101" source="t49" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a102" source="p10" target="t50">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a103" source="t50" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a104" source="p10" target="t51">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a105" source="t51" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a106" source="p10" target="t52">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a107" source="t52" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a108" source="p6" target="t53">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a109" source="t53" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a110" source="p6" target="t54">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a111" source="t54" target="p7">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a112" source="p7" target="t55">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a113" source="t55" target="p6">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a114" source="p5" target="t56">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a115" source="t56" target="p4">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a116" source="p4" target="t57">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a117" source="t57" target="p3">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a118" source="p2" target="t58">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+            <arc id="a119" source="t58" target="p1">
+                <inscription>
+                    <text>1</text>
+                </inscription>
+            </arc>
+        </page>
+        <finalmarkings>
+            <marking>
+                <place idref="p1">
+                    <text>1</text>
+                </place>
+            </marking>
+        </finalmarkings>
+    </net>
+</pnml>
